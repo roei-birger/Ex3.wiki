@@ -8,7 +8,7 @@ Each node has some features, such as:
 • **_tag_**- represents the node's tag .<br />
 • **_info_**- represents the node's info .<br />
 • **_myLocation_**- 3D location on the graph .<br />
-• **_myNeighbors_**- dictionary of all the nodes in the Graph.<br />
+• **_myNeighbors_**- dictionary of all the node's neighbors in the Graph.<br />
 • **_inEdges_**- dictionary of all the nodes connected to (into) the node.<br />
 • **_outEdges_**- dictionary of all the nodes connected from the node.<br />
 
