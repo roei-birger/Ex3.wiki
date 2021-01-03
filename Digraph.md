@@ -21,7 +21,7 @@ Each graph has some features, such as:
 **_get_node(self, node_id: int) -> NodeData:_** - Return the node of this key, null if none.<br />
 **_v_size(self) -> int:_** - Return the number of vertices (nodes) on the graph.<br />
 **_e_size(self) -> int:_** - Return the number of edges on the graph.<br />
-**_get_all_v(self) -> dict:_** - Rreturn a dictionary of all the nodes in the graph.<br />
+**_get_all_v(self) -> dict:_** - Return a dictionary of all the nodes in the graph.<br />
 **_all_in_edges_of_node(self, id1: int) -> dict:_** - Return a dictionary of all the nodes connected to (into) the node.<br />
 **_all_out_edges_of_node(self, id1: int) -> dict:_** - Return a dictionary of all the nodes from the node.<br />
 **_get_mc(self) -> int:_** - Return the Mode Count of the changes made on the graph.<br />
