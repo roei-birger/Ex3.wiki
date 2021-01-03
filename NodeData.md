@@ -16,7 +16,6 @@ Each node has some features, such as:
 **___init__(self, id: int, tag: int = 0, location: tuple = None):_** - Constructs a NodeData with the same details that was received.<br />
 **___str__(self) -> str:_** - Return a string (str) representation of the NodeData.<br />
 **___repr__(self) -> str:_** - Return a string (repr) representation of the NodeData.<br />
-**___repr__(self) -> str:_** - Return a string (repr) representation of the NodeData.<br />
 **_hasNi(self, node_id: int) -> bool:_** - Return true if there's an edge between the vertices.<br />
 **_addNi(self, node, weight: float) -> bool:_** - This function creates an edge between this vertex and node_data (t).<br />
 **_removeNode(self, node) -> bool:_** - Removes the node and the edges between this vertex and others.<br />
