@@ -7,3 +7,6 @@ The graph contains a vertex number and the weight of the edge between 2 vertexes
 
 In this project we used the infrastructure of a directed weighted graph.<br />
 Building the graph's data structurs and algorithms.<br />
+
+
+***Authors:** Roei Birger & Yaara Barak*.<br />
