@@ -5,7 +5,6 @@ To compare we created 4 random graphs (100,10000,100000,1000000 vertices) with d
 In each code, we "loaded" the same 4 graphs and ran the algorithms on them.<br />
 The test is designed to test and compare the running times and correctness of the algorithms in each of the graph's exercises.<br />
 
-	**Example of a graph of 100 vertices + image**
 
 **_Workspace:_**<br />
 
