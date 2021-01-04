@@ -68,6 +68,6 @@ _result for 1000000 vertices with 1000000 edges:_
 **_Conclusions:_**<br />
 After an in-depth investigation, we concluded that the algorithms produced by NetworkX were noticeably the most efficient.<br />
 
-Attached is a diagram illustrating the overall comparison between the three workspaces tested -<br />
+**_Attached is a diagram illustrating the overall comparison between the three workspaces tested -_**<br />
 
-                   **Diagram**
+![An Example:](https://github.com/roei-birger/Ex3/blob/master/data/MyDiagram.png)<br />
