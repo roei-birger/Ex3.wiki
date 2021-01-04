@@ -16,6 +16,6 @@ Each GraphAlgo has some features, such as:
 **_shortest_path_dist(self, id1: int, id2: int) -> float:_** - Returns the length of the shortest path between two vertexes on the graph using shortest_path method.<br />
 **_connected_component(self, id1: int) -> list:_** - Return the Strongly Connected Component(SCC) node list of the given node id using bfs Algorithm.<br />
 **_connected_components(self) -> List[list]:_** - Return the list all the Strongly Connected Component(SCC) in the graph using connected_component method.<br />
-**_plot_graph(self) -> None:_** - Plots the graph..<br />
+**_plot_graph(self) -> None:_** - Plots the graph by using matplotlib.<br />
 
 
