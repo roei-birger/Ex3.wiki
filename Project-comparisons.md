@@ -1,6 +1,6 @@
 **_Compare projects:_**<br />
 
-As part of the project we compared the algorithms we built against  the  solutions of  networkX  and  Ex2 project.<br />  
+As part of the project we compared the algorithms we built against the solutions of networkX and Ex2 project.<br />  
 To compare we produced four random graphs (100,10000,100000,1000000 vertices) with different amount of vertices.<br />
 In each code we "loaded" the same four graphs and ranthealgorithms on them.<br />
 The test is designed to test and compare the running times and correctness of the algorithms in each of the graph's exercises.<br />
