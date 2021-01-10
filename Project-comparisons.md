@@ -34,7 +34,7 @@ _result for 100 vertices with 100 edges:_
 | :------|  :------|:-----|:------|
 |  **_load_**   | 0.0082s    |0.047s|0.00043s|
 |    **_shortest path_**    | 0.00s   |0.004s|0.00s   |
-|    **_connected component_**   | 0.001s|0.001s|0.00s|
+|    **_connected component_**   | 0.001s|0.001s|---|
 |   **_connected components_**   | 0.001s|0.002s|0.001s|
 
 _result for 10000 vertices with 10000 edges:_
@@ -43,7 +43,7 @@ _result for 10000 vertices with 10000 edges:_
 | :------|  :------|:-----|:------|
 |  **_load_**   | 0.105s    |0.184s|0.086s|
 |    **_shortest path_**    | 0.00s   |0.00s|0.001s   |
-|    **_connected component_**   | 0.004s|0.04s|0.038s|
+|    **_connected component_**   | 0.004s|0.04s|---|
 |   **_connected components_**   | 0.393s|0.165s|0.053s|
 
 _result for 100000 vertices with 100000 edges:_
@@ -52,7 +52,7 @@ _result for 100000 vertices with 100000 edges:_
 | :------|  :------|:-----|:------|
 |  **_load_**   | 0.655s    |0.401s|0.554s|
 |    **_shortest path_**    | 0.004s   |0.00s|0.00s   |
-|    **_connected component_**   | 0.047s|0.019s|0.01s|
+|    **_connected component_**   | 0.047s|0.019s|---|
 |   **_connected components_**   | 9.14s|3.239s|0.414s|
 
 _result for 1000000 vertices with 1000000 edges:_
@@ -61,7 +61,7 @@ _result for 1000000 vertices with 1000000 edges:_
 | :------|  :------|:-----|:------|
 |  **_load_**   | 8.9s    |6.09s|7.39s|
 |    **_shortest path_**    | 1.18s   |0.046s|0.111s   |
-|    **_connected component_**   | 0.557s|0.24s|0.19s|
+|    **_connected component_**   | 0.557s|0.24s|---|
 |   **_connected components_**   | 26.08s|6.416s|5.904s|
 
 
